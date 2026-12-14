@@ -41,3 +41,6 @@
 <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
 
 </details>
+
+
+  <img src="https://github-profile-maker.vercel.app/api/top-langs?username=rshn-a&theme=tokyonight&layout=compact&hide_border=true&hide_progress=false&langs_count=6&border_radius=0" alt="Top Languages" width="49%" height="230" style="" />
